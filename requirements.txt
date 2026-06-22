@@ -1,0 +1,9 @@
+# Backend — Google APIs (read-only Gmail + Chat). Install with:
+#   pip install -r requirements.txt
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+
+# UI is native GTK4 + libadwaita via the SYSTEM PyGObject (gi) — NOT pip.
+# On Fedora these are already present (python3-gobject, gtk4, libadwaita).
+# The venv uses include-system-site-packages=true to see them.

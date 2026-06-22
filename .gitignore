@@ -1,0 +1,17 @@
+# Secrets & personal data — NEVER commit
+# (comments must be on their own line; git has no inline comments)
+
+# Your OAuth client_secret.json
+credentials/*.json
+# Your per-account login tokens
+credentials/tokens/
+# Local SQLite cache = your actual emails & chats
+data/
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

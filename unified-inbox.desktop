@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Unified Inbox
+Comment=All your important mail and chats from every account in one window
+Exec=env GSK_RENDERER=cairo __APP_DIR__/.venv/bin/python __APP_DIR__/gtk_app.py
+Path=__APP_DIR__
+Icon=unified-inbox
+Terminal=false
+Categories=Network;Email;Office;
+Keywords=mail;email;gmail;inbox;chat;
+StartupNotify=true
+StartupWMClass=com.amit.unifiedinbox
